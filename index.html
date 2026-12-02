@@ -247,6 +247,62 @@
 
     <p><b>Правило:</b> Если между тегами стоит пробел, стиль применится ко всем вложенным элементам на любом уровне глубины. Если элементы нужно выбрать строго "родитель > ребенок", то используют знак больше: <b>main > p</b>.</p>
 
+    <hr>
+
+    <h2>10. Стили рамок (border)</h2>
+    <p>Рамка состоит из трех параметров: толщина, стиль и цвет. Стили бывают разные:</p>
+    
+    <div class="border-demo">
+        <div class="box solid">solid (сплошная)</div>
+        <div class="box dotted">dotted (точками)</div>
+        <div class="box dashed">dashed (пунктиром)</div>
+        <div class="box double">double (двойная)</div>
+        <div class="box groove">groove (вдавленная)</div>
+        <div class="box ridge">ridge (выпуклая)</div>
+    </div>
+
+    <p>Можно задавать разные рамки для каждой стороны отдельно:</p>
+    <table border="1">
+        <tr>
+            <td>
+                <p>img {</p>
+                <p>border-top: 7px double blue;</p>
+                <p>border-right: 5px dotted yellow;</p>
+                <p>border-bottom: 3px dashed red;</p>
+                <p>border-left: 10px ridge green;</p>
+                <p>}</p>
+            </td>
+        </tr>
+    </table>
+
+    <hr>
+
+    <h2>11. Скругление углов (border-radius)</h2>
+    <p>Свойство <b>border-radius</b> скругляет углы элемента. Если написать одно значение — скруглит все углы одинаково. Если четыре — то по часовой стрелке (начиная с левого верхнего).</p>
+
+    <table border="1">
+        <tr>
+            <td>
+                <p>p {</p>
+                <p>border: 5px solid blue;</p>
+                <p>border-radius: 55px;</p>
+                <p>}</p>
+            </td>
+        </tr>
+    </table>
+
+    <p>Пример с четырьмя значениями (разные углы):</p>
+    
+    <div class="radius-demo">
+        <div class="radius-box">
+            Здесь углы скруглены по-разному:<br>
+            Слева сверху — 20%<br>
+            Справа сверху — 40%<br>
+            Справа снизу — 5%<br>
+            Слева снизу — 60%
+        </div>
+    </div>
+
 </main>
 
 <hr>
@@ -257,6 +313,5 @@
         <p>Шпаргалка начинающего веб-разработчика</p>
     </center>
 </footer>
-
 </body>
 </html>
